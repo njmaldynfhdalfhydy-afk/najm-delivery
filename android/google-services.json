@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "544412541877",
+    "project_id": "najmdelivery-85919",
+    "storage_bucket": "najmdelivery-85919.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:544412541877:android:902492c73b2bd3096a2ffc",
+        "android_client_info": {
+          "package_name": "com.example.helloworld"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAttjtyOPUJcMunEutFW7hKZHMajkDHQU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
